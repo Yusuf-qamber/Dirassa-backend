@@ -20,7 +20,7 @@ const signToken = (user) =>
 
 router.post("/sign-up", async (req, res) => {
   try {
-    const { username,emaill, password,picture } = req.body;
+    const { username,email, password,picture } = req.body;
     const passwordRegex =
       /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{12,}$/;
 
